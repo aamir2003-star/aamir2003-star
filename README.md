@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi 👋, I'm Aamir Shaikh
 
-<!--
-**aamir2003-star/aamir2003-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a MERN Stack Developer Intern from Ahmedabad, India who loves building scalable web applications, real-time systems, and AI-powered products.
 
-Here are some ideas to get you started:
+I enjoy learning backend architecture, system design, WebSockets, and modern web technologies by building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔭 What Am I Currently Working On?
+
+* Building AI-powered applications using the MERN stack
+* Working on real-time systems with Socket.IO
+* Learning advanced backend development and scalable architecture
+* Exploring Next.js, DevOps, and cloud technologies
+* Improving authentication and API design skills
+
+---
+
+## 🛠️ Tools & Technologies I Use
+
+### Frontend
+
+* React.js
+* HTML5
+* CSS3
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+* REST APIs
+* JWT Authentication
+
+### Database
+
+* MongoDB
+* PostgreSQL
+
+### Real-Time & AI
+
+* Socket.IO
+* WebRTC
+* Google Gemini API
+
+### Tools
+
+* Git & GitHub
+* VS Code
+* Postman
+
+---
+
+## 📫 How To Reach Me?
+
+* 📧 Email: [aamir576shaikh@gmail.com](mailto:aamir576shaikh@gmail.com)
+* 💼 LinkedIn: https://linkedin.com/in/shaikh-aamir
+* 💻 GitHub: https://github.com/aamir2003-star
+
+---
+
+⭐ Always learning, building, and improving.
