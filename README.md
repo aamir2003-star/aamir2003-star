@@ -55,7 +55,7 @@ I enjoy learning backend architecture, system design, WebSockets, and modern web
 
 * 📧 Email: [aamir576shaikh@gmail.com](mailto:aamir576shaikh@gmail.com)
 * 💼 LinkedIn: https://linkedin.com/in/shaikh-aamir
-* 💻 GitHub: https://github.com/aamir2003-star
+* 💻 Instagram: https://www.instagram.com/_aamir_shaikh_004/
 
 ---
 
