@@ -1,6 +1,6 @@
 # Hi 👋, I'm Aamir Shaikh
 
-I'm a MERN Stack Developer Intern from Ahmedabad, India who loves building scalable web applications, real-time systems, and AI-powered products.
+I'm a MERN Stack Developer from Ahmedabad, India who loves building scalable web applications, real-time systems, and AI-powered products.
 
 I enjoy learning backend architecture, system design, WebSockets, and modern web technologies by building practical projects.
 
